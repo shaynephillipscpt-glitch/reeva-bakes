@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu - Reeva Bakes</title>
+
+    <style>
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf5;
+    color: #3b2921;
+}
+
+/* HEADER */
+
+header {
+    background: #fffaf5;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #a94f16;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #3b2921;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b85c1c;
+}
+
+/* MENU */
+
+.menu {
+    max-width: 1150px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.menu h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 50px;
+    color: #8f4210;
+    margin-bottom: 15px;
+}
+
+.menu-intro {
+    text-align: center;
+    font-size: 18px;
+    color: #6d5a50;
+    margin-bottom: 50px;
+}
+
+/* FOOD CARDS */
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.item {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(70,40,20,0.10);
+    text-align: center;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-8px);
+}
+
+.item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.item h2 {
+    font-family: Georgia, serif;
+    color: #8f4210;
+    margin: 22px 15px 10px;
+}
+
+.item p {
+    padding: 0 20px;
+    color: #6d5a50;
+}
+
+.price {
+    font-size: 21px;
+    font-weight: bold;
+    color: #b85c1c !important;
+    margin-top: 15px;
+}
+
+.order-button {
+    display: inline-block;
+    background: #b85c1c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.order-button:hover {
+    background: #8f4210;
+}
+
+/* FOOTER */
+
+footer {
+    background: #241914;
+    color: #d9c8be;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+    .items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .items {
+        grid-template-columns: 1fr;
+    }
+
+    .menu h1 {
+        font-size: 40px;
+    }
+}
+        
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+    <div class="logo">
+        Reeva Bakes
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+    <section class="menu">
+
+        <h1>Our Menu</h1>
+
+<p class="menu-intro">
+    Freshly baked treats and homemade favourites,
+    prepared with care and made to order.
+</p>
+
+        <div class="items">
+
+            <div class="item">
+                <img src="images.jfif" alt="Food item">
+                <h2>Chocolate Cake</h2>
+                <p>Description of the dish goes here.</p>
+                <p class="price">From R450.00</p>
+                <a href="contact.html" class="order-button">Order Now</a>
+            </div>
+
+            <div class="item">
+                <img src="images (1).jfif" alt="Food item">
+                <h2>Lemon Meringue</h2>
+                <p>Description of the dish goes here.</p>
+                <p class="price">R200.00</p>
+                <a href="contact.html" class="order-button">Order Now</a>
+            </div>
+
+            <div class="item">
+                <img src="images (2).jfif" alt="Food item">
+                <h2>Birthday Cakes</h2>
+                <p>Description of the dish goes here.</p>
+                <p class="price">From R450.00</p>
+                <a href="contact.html" class="order-button">Order Now</a>
+            </div>
+
+            <div class="item">
+                <img src="images (3).jfif" alt="Food item">
+                <h2>Cupcakes</h2>
+                <p>Description of the dish goes here.</p>
+                <p class="price">From R10.00</p>
+                <a href="contact.html" class="order-button">Order Now</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy;2026 Reeva Bakes. All rights reserved</p>
+    </footer>
+
+</body>
+
+</html>
